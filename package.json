@@ -59,17 +59,17 @@
     "release:dry": "npm pack --dry-run"
   },
   "devDependencies": {
-    "@changesets/cli": "3.0.3",
-    "@microsoft/api-extractor": "7.60.1",
-    "@types/node": "26.6.6",
-    "@vitest/browser-playwright": "5.1.0",
-    "@vitest/coverage-v8": "5.1.0",
+    "@changesets/cli": "3.1.0",
+    "@microsoft/api-extractor": "7.60.2",
+    "@types/node": "26.6.11",
+    "@vitest/browser-playwright": "5.1.2",
+    "@vitest/coverage-v8": "5.1.2",
     "eslint-plugin-unicorn": "79.0.0",
-    "oxlint": "1.93.0",
-    "oxlint-tsgolint": "7.0.2007",
-    "prettier": "3.10.1",
-    "tsdown": "0.23.7",
+    "oxlint": "1.96.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "prettier": "3.10.2",
+    "tsdown": "0.23.8",
     "typescript": "7.0.2",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   }
 }
